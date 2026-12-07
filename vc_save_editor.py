@@ -722,6 +722,16 @@ def run_gui():
             if len(subs) > 1 or sub != sec:
                 box = ttk.Labelframe(sf.inner, text=sub)
                 box.pack(fill="x", padx=8, pady=4, anchor="n")
+                if sub == "Mr. Black Payphone Missions":
+                    tk.Label(box, justify="left", wraplength=620, fg="#666",
+                             text="Ticking these rows only edits the checklist "
+                                  "and the progress counters. GTA Vice City "
+                                  "does not replay a mission that was already "
+                                  "passed: the mission script that made the "
+                                  "payphone ring has ended, and a save cannot "
+                                  "start it again. Use a backup from before "
+                                  "that mission if you want to play it."
+                             ).pack(fill="x", padx=6, pady=(2, 4))
             else:
                 box = sf.inner
             for it in same:

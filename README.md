@@ -128,6 +128,12 @@ You can verify the result yourself by uploading the file to
   everything by structure, so it isn't tied to one specific playthrough.
 - Single-player only. It edits your local save file; it does not touch
   online services. Still — always keep a backup.
+- **Payphone missions cannot be replayed.** Unticking one of the
+  **Mr. Black Payphone Missions** rewrites the checklist and the progress
+  counters, but not the payphone: the mission script that made it ring has
+  already ended, and a save file cannot start it again. Like a story
+  mission, a mission that was passed can only be played from a backup made
+  before it.
 - Missing a feature or found a bug? See [Contributing](#contributing).
 
 ## Contributing
